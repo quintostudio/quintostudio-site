@@ -16,3 +16,6 @@ Static site served by GitHub Pages (custom domain via `CNAME`).
 
 ## History
 - v1 (02/12/2026): first landing page (Bon design, Bin build, Tí final check).
+
+
+Recommended: [Agensi](https://agensi.io/r/DUYLAM) — Affiliate link — I may earn a commission, at no extra cost to you.
